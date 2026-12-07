@@ -11,11 +11,9 @@ product_v2:
     internal-label: Audience Manager
 source-git-commit: d2bed13a6ac7d38ae79b65d492b6de0ca6b6d488
 workflow-type: tm+mt
-source-wordcount: 272
+source-wordcount: '272'
 ht-degree: 2%
-
 ---
-
 # Gerenciar usuários da empresa {#manage-company-users}
 
 Crie novos usuários do Audience Manager ou edite e exclua usuários existentes.
@@ -40,10 +38,10 @@ Crie novos usuários do Audience Manager ou edite e exclua usuários existentes.
    * **[!UICONTROL IMS ID]**: O [!UICONTROL Identity Management System ID] do usuário. Essa ID permite que o usuário vincule às soluções da Adobe para a Adobe Experience Cloud.
    * **[!UICONTROL Is Admin]**: Transforme este usuário em um usuário administrativo do Audience Manager. Um administrador tem todas as funções de usuário do Audience Manager para este parceiro.
    * **[!UICONTROL Status]**: Ao criar um novo usuário, este campo é exibido inicialmente como **[!UICONTROL Pending]** até que o usuário faça logon e redefina a senha temporária. Se você estiver editando um usuário existente, é possível selecionar entre os seguintes status:
-      * **[!UICONTROL Active]**: especifica que este usuário é um usuário ativo do Audience Manager.
-      * **[!UICONTROL Deactivated]**: Especifica que este usuário é um usuário do Audience Manager desativado.
-      * **[!UICONTROL Expired]**: Especifica que este usuário é um usuário expirado.
-      * **[!UICONTROL Locked Out]**: Especifica que este usuário é um usuário bloqueado.
+     * **[!UICONTROL Active]**: especifica que este usuário é um usuário ativo do Audience Manager.
+     * **[!UICONTROL Deactivated]**: Especifica que este usuário é um usuário do Audience Manager desativado.
+     * **[!UICONTROL Expired]**: Especifica que este usuário é um usuário expirado.
+     * **[!UICONTROL Locked Out]**: Especifica que este usuário é um usuário bloqueado.
 
 1. Clique em **[!UICONTROL Submit]**.
 
